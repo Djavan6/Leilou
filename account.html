@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-br"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="icon" href="favicon.svg"/>
+<link rel="stylesheet" href="styles.css"/>
+<title>Leilou — Deu lance, levou.</title>
+</head><body>
+<nav class="nav">
+  <a class="brand" href="index.html"><img class="logo" src="favicon.svg"/><strong>Leilou</strong></a>
+  <div>
+    <a href="auctions.html" class="btn ghost">Leilões</a>
+    <a href="buy-credits.html" class="btn ghost">Comprar lances</a>
+    <a href="account.html" class="btn">Minha conta</a>
+  </div>
+</nav>
+<div class="container">
+
+<section class="card">
+  <h2>Minha conta</h2>
+  <div id="auth"></div>
+</section>
+
+<section class="card">
+  <h3>Produtos arrematados</h3>
+  <table class="table">
+    <thead><tr><th>Produto</th><th>Preço final</th><th>Frete (PAC)</th><th>SEDEX</th><th>Total menor</th></tr></thead>
+    <tbody id="won"></tbody>
+  </table>
+</section>
+
+</div>
+<footer class="footer">© <span id="year"></span> Leilou — Transparência em cada centavo.</footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body></html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-br"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="icon" href="favicon.svg"/>
+<link rel="stylesheet" href="styles.css"/>
+<title>Leilou — Deu lance, levou.</title>
+</head><body>
+<nav class="nav">
+  <a class="brand" href="index.html"><img class="logo" src="favicon.svg"/><strong>Leilou</strong></a>
+  <div>
+    <a href="auctions.html" class="btn ghost">Leilões</a>
+    <a href="buy-credits.html" class="btn ghost">Comprar lances</a>
+    <a href="account.html" class="btn">Minha conta</a>
+  </div>
+</nav>
+<div class="container">
+
+<section class="card hero">
+  <h1>Seu leilão online, simples e rápido</h1>
+  <p class="muted">Cada lance custa <strong>R$ 1,00</strong> e aumenta o preço em <strong>R$ 0,01</strong>. Transparente do começo ao fim.</p>
+  <div>
+    <a class="btn" href="auctions.html">Ver leilões</a>
+    <a class="btn secondary" href="buy-credits.html">Comprar lances</a>
+  </div>
+</section>
+
+<section class="card">
+  <h3>Leilões em destaque</h3>
+  <div id="featured" class="grid cols-3"></div>
+</section>
+
+</div>
+<footer class="footer">© <span id="year"></span> Leilou — Transparência em cada centavo.</footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body></html>

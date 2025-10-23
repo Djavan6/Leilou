@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-br"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="icon" href="favicon.svg"/>
+<link rel="stylesheet" href="styles.css"/>
+<title>Leilou — Deu lance, levou.</title>
+</head><body>
+<nav class="nav">
+  <a class="brand" href="index.html"><img class="logo" src="favicon.svg"/><strong>Leilou</strong></a>
+  <div>
+    <a href="auctions.html" class="btn ghost">Leilões</a>
+    <a href="buy-credits.html" class="btn ghost">Comprar lances</a>
+    <a href="account.html" class="btn">Minha conta</a>
+  </div>
+</nav>
+<div class="container">
+
+<section class="card">
+  <h2>Comprar lances</h2>
+  <p class="muted">Escolha um pacote para turbinar seus lances. Pagamento simulado (créditos caem na hora).</p>
+  <div class="grid cols-3">
+    <div class="card"><h3>Pacote Starter</h3><p>50 lances</p><p class="price">R$ 50,00</p><button class="btn" onclick="LEILOU.buy(50)">Comprar</button></div>
+    <div class="card"><h3>Pacote Pro</h3><p>120 lances</p><p class="price">R$ 120,00</p><button class="btn" onclick="LEILOU.buy(120)">Comprar</button></div>
+    <div class="card"><h3>Pacote Turbo</h3><p>300 lances</p><p class="price">R$ 300,00</p><button class="btn" onclick="LEILOU.buy(300)">Comprar</button></div>
+  </div>
+</section>
+
+<section class="card">
+  <h3>Seu saldo</h3>
+  <p class="muted">Créditos atuais: <strong id="credits">0</strong></p>
+</section>
+
+</div>
+<footer class="footer">© <span id="year"></span> Leilou — Transparência em cada centavo.</footer>
+<script src="config.js"></script>
+<script src="app.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body></html>

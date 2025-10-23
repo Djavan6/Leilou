@@ -1,0 +1,1 @@
+window.CONFIG = { API_BASE: 'https://leilou-shipping.onrender.com' };
